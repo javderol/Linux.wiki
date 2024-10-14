@@ -1,8 +1,6 @@
 # Fundamentos de Linux
 
-<div align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/1024px-Tux.svg.png" alt="Imagen Linux" width="300"/>
-</div>
+
   
 ## Índice
 - [Introducción a Linux](#introducción-a-linux)
